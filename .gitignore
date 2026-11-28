@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+node_modules/
+3-api-and-webapp/web/.next/
+3-api-and-webapp/web/out/
+3-api-and-webapp/web/node_modules/
+*.tsbuildinfo
+.DS_Store

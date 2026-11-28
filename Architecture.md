@@ -158,36 +158,43 @@ return x_best
 ## 4. Repository structure
 
 ```
-bat-diet/
-├─ architect.md                  # this file
-├─ README.md                     # setup + run instructions (Persian + English)
-├─ data/
-│  ├─ foods.json                 # dataset (section 2.1)
-│  └─ scenarios.json             # the 5 demo scenarios (section 8.4)
-├─ core/                         # PERSON 3 — pure Python, no web deps
-│  ├─ __init__.py
-│  ├─ dataset.py                 # load + validate foods.json, print table
-│  ├─ model.py                   # cost / energy / protein / fitness / feasibility check
-│  ├─ bat.py                     # Bat Algorithm (section 3)
-│  ├─ lp_solver.py               # linprog reference solution
-│  ├─ experiments.py             # multi-run stats, param sweep, comparison
-│  ├─ plots.py                   # matplotlib figures
-│  └─ config.py                  # dataclass BatConfig with defaults
-├─ results/                      # generated artifacts (committed)
-│  ├─ convergence.png  boxplot.png  param_sweep.csv  comparison.csv
-│  └─ backup_run.json            # fixed-seed run for demo fallback
-├─ api/                          # PERSON 4 — FastAPI
-│  ├─ main.py  schemas.py  routes.py
-├─ web/                          # PERSON 4 — frontend
-│  ├─ (Vite + React + TypeScript + Tailwind + Recharts)  # or Streamlit fallback (section 8.6)
-│  └─ public/fonts/B_Koodak_Bold.ttf
-├─ tests/                        # pytest
-│  ├─ test_model.py  test_bat.py  test_lp.py  test_api.py
-├─ docs/decisions.md             # every ambiguous choice + reason
-└─ requirements.txt              # numpy scipy matplotlib pandas fastapi uvicorn pydantic pytest
+BAT Algorithm/
+├─ Architecture.md                  # this file
+├─ README.md                        # setup + run instructions (Persian + English)
+├─ requirements.txt
+├─ pyproject.toml
+├─ 1-slides-and-theory/             # PERSON 1 & 2 — slides, scripts, cheat sheet
+│  ├─ PowerPoint/
+│  ├─ Presentation Text/
+│  └─ Cheat sheet and question bank/
+├─ 2-core-and-experiments/          # PERSON 3 — pure Python, data, results, tests
+│  ├─ data/
+│  │  ├─ foods.json                 # dataset (section 2.1)
+│  │  └─ scenarios.json             # the 5 demo scenarios (section 8.4)
+│  ├─ core/
+│  │  ├─ __init__.py
+│  │  ├─ dataset.py                 # load + validate foods.json, print table
+│  │  ├─ model.py                   # cost / energy / protein / fitness / feasibility check
+│  │  ├─ bat.py                     # Bat Algorithm (section 3)
+│  │  ├─ lp_solver.py               # linprog reference solution
+│  │  ├─ experiments.py             # multi-run stats, param sweep, comparison
+│  │  ├─ plots.py                   # matplotlib figures
+│  │  └─ config.py                  # dataclass BatConfig with defaults
+│  ├─ results/                      # generated artifacts (committed)
+│  │  ├─ convergence.png  boxplot.png  param_sweep.csv  comparison.csv
+│  │  └─ backup_run.json            # fixed-seed run for demo fallback
+│  ├─ tests/                        # test_dataset.py, test_model.py, test_bat.py, test_lp.py, ...
+│  └─ docs/decisions.md             # every ambiguous choice + reason
+└─ 3-api-and-webapp/                # PERSON 4 — FastAPI + Next.js web app
+   ├─ api/
+   │  ├─ main.py  schemas.py  routes.py
+   ├─ web/                          # Next.js App Router + TypeScript + Tailwind + Recharts
+   │  └─ public/fonts/BKOODB.woff
+   ├─ tests/test_api.py
+   └─ docs/speaker4_presentation.md
 ```
 
-Tech: Python 3.11+, NumPy, SciPy, Matplotlib, pandas, FastAPI + Uvicorn, pytest. Frontend: Vite + React + TypeScript + Tailwind + Recharts (box plot can be custom SVG or `recharts` composed chart). CORS enabled for `localhost`.
+Tech: Python 3.11+, NumPy, SciPy, Matplotlib, pandas, FastAPI + Uvicorn, pytest. Frontend: Next.js (App Router) + React + TypeScript + Tailwind + Recharts (custom SVG box plot). CORS enabled for `localhost`.
 
 ---
 
