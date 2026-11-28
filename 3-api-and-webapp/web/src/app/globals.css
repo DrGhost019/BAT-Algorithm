@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "B Koodak";
+  src: url("/fonts/BKOODB.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: "B Koodak", Tahoma, "Segoe UI", sans-serif;
+    background-color: #f3effb;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(123, 79, 214, 0.1) 0%, transparent 38%),
+      radial-gradient(circle at 88% 15%, rgba(255, 212, 59, 0.16) 0%, transparent 32%),
+      radial-gradient(#4b2a8f14 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 24px 24px;
+  }
+
+  input[type="number"],
+  input[type="text"].latin-input {
+    direction: ltr;
+    text-align: left;
+  }
+}
+
+/* Custom sleek range slider matching Purple + Gold theme */
+input[type="range"].bat-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 7px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #e5dcfa 0%, #d4c3fa 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].bat-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #4b2a8f;
+  border: 2.5px solid #ffd43b;
+  box-shadow: 0 2px 8px rgba(75, 42, 143, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"].bat-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 3px 12px rgba(75, 42, 143, 0.5);
+}
+
+input[type="range"].bat-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #4b2a8f;
+  border: 2.5px solid #ffd43b;
+  box-shadow: 0 2px 8px rgba(75, 42, 143, 0.35);
+  transition: transform 0.15s ease;
+}
