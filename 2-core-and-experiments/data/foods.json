@@ -1,0 +1,71 @@
+{
+  "unit": "per_100g",
+  "price_unit": "thousand_toman",
+  "constraints": {
+    "energy_min": 1800,
+    "energy_max": 2200,
+    "protein_min": 70
+  },
+  "foods": [
+    {
+      "id": "bread",
+      "name_fa": "نان",
+      "name_en": "Bread",
+      "energy_kcal": 270,
+      "protein_g": 9,
+      "price": 6,
+      "min_g": 100,
+      "max_g": 400
+    },
+    {
+      "id": "rice",
+      "name_fa": "برنج پخته",
+      "name_en": "Cooked rice",
+      "energy_kcal": 130,
+      "protein_g": 2.7,
+      "price": 9,
+      "min_g": 100,
+      "max_g": 400
+    },
+    {
+      "id": "chicken",
+      "name_fa": "مرغ پخته",
+      "name_en": "Cooked chicken",
+      "energy_kcal": 190,
+      "protein_g": 27,
+      "price": 30,
+      "min_g": 50,
+      "max_g": 300
+    },
+    {
+      "id": "egg",
+      "name_fa": "تخم‌مرغ",
+      "name_en": "Egg",
+      "energy_kcal": 143,
+      "protein_g": 12.6,
+      "price": 12,
+      "min_g": 0,
+      "max_g": 200
+    },
+    {
+      "id": "lentil",
+      "name_fa": "عدس پخته",
+      "name_en": "Cooked lentils",
+      "energy_kcal": 116,
+      "protein_g": 9,
+      "price": 10,
+      "min_g": 0,
+      "max_g": 300
+    },
+    {
+      "id": "yogurt",
+      "name_fa": "ماست",
+      "name_en": "Yogurt",
+      "energy_kcal": 60,
+      "protein_g": 3.5,
+      "price": 8,
+      "min_g": 100,
+      "max_g": 400
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+item,label,ba_single,ba_multi_mean,ba_multi_std,ba_multi_min,ba_multi_max,lp_exact,diff_single_vs_lp,gap_percent
+total_cost,Daily Cost (thousand toman),87.3196,87.4441,0.1676,87.2943,87.8127,87.2636,0.056,0.0642
+energy_kcal,Total Energy (kcal),1800.33,,,,,1800.0,0.33,
+protein_g,Total Protein (g),70.07,,,,,70.0,0.07,
+feasible_rate,Feasible Rate,1.0,1.0,,,,1.0,,0.2068
+food_bread_g,Bread (g),400.0,,,,,400.0,0.0,
+food_rice_g,Cooked rice (g),373.79,,,,,374.47,-0.68,
+food_chicken_g,Cooked chicken (g),50.0,,,,,50.0,0.0,
+food_egg_g,Egg (g),54.31,,,,,54.68,-0.37,
+food_lentil_g,Cooked lentils (g),1.29,,,,,0.0,1.29,
+food_yogurt_g,Yogurt (g),100.4,,,,,100.0,0.4,

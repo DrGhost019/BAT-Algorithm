@@ -1,0 +1,64 @@
+[
+  {
+    "id": "default",
+    "title_fa": "تنظیمات پیش‌فرض",
+    "description_fa": "اجرای الگوریتم خفاش با پارامترهای استاندارد پروژه و مقایسه با جواب بهینهٔ LP.",
+    "config_overrides": {},
+    "dataset_overrides": null,
+    "expected_note_fa": "برنامهٔ معتبر با فاصلهٔ چند درصدی از جواب مرجع LP (حدود ۸۷٫۳ هزار تومان)."
+  },
+  {
+    "id": "small_population",
+    "title_fa": "جمعیت خیلی کم",
+    "description_fa": "کاهش تعداد خفاش‌ها به n = 5 برای مشاهدهٔ اثر کمبود تنوع در جمعیت.",
+    "config_overrides": {
+      "n": 5
+    },
+    "dataset_overrides": null,
+    "expected_note_fa": "همگرایی زودهنگام، هزینهٔ بدتر و ناپایداری بیشتر در اجرای چندباره."
+  },
+  {
+    "id": "tiny_lambda",
+    "title_fa": "λ خیلی کوچک",
+    "description_fa": "کاهش ضریب جریمه به λ = 0.001 برای مشاهدهٔ شکست در رعایت قیدها.",
+    "config_overrides": {
+      "lam": 0.001
+    },
+    "dataset_overrides": null,
+    "expected_note_fa": "هزینهٔ پایین‌تر اما نقض قید انرژی یا پروتئین (وضعیت ✗)."
+  },
+  {
+    "id": "price_change",
+    "title_fa": "تغییر قیمت",
+    "description_fa": "افزایش قیمت برنج از ۹ به ۲۰ هزار تومان و کاهش حداقل مرغ به صفر برای مشاهدهٔ تغییر ترکیب برنامه.",
+    "config_overrides": {},
+    "dataset_overrides": {
+      "food_updates": {
+        "rice": { "price": 20 },
+        "chicken": { "min_g": 0 }
+      }
+    },
+    "expected_note_fa": "سهم برنج در برنامه کاهش می‌یابد و ترکیب بهینهٔ جدیدی در هر دو روش BA و LP دیده می‌شود."
+  },
+  {
+    "id": "new_food",
+    "title_fa": "افزودن غذا یا قید",
+    "description_fa": "افزودن سیب‌زمینی به جدول غذاها برای نمایش انعطاف‌پذیری داده‌محور مدل.",
+    "config_overrides": {},
+    "dataset_overrides": {
+      "add_foods": [
+        {
+          "id": "potato",
+          "name_fa": "سیب‌زمینی",
+          "name_en": "Potato",
+          "energy_kcal": 87,
+          "protein_g": 1.9,
+          "price": 4,
+          "min_g": 0,
+          "max_g": 400
+        }
+      ]
+    },
+    "expected_note_fa": "هر دو الگوریتم BA و LP بدون تغییر کد با غذای جدید کار می‌کنند و هزینهٔ کمتری پیدا می‌شود."
+  }
+]
